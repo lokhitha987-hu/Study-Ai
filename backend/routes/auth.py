@@ -128,6 +128,31 @@ def _verify_firebase_id_token(id_token: str):
         return None
 
     try:
+        import jwt
+
+        certs_response = requests.get(
+            "https://www.googleapis.com/robot/v1/metadata/x509/"
+            "securetoken@system.gserviceaccount.com",
+            timeout=10,
+        )
+        certs_response.raise_for_status()
+        certs = certs_response.json()
+        header = jwt.get_unverified_header(id_token)
+        certificate = certs.get(header.get("kid"))
+        if certificate:
+            claims = jwt.decode(
+                id_token,
+                certificate,
+                algorithms=["RS256"],
+                audience=project_id,
+                issuer=f"https://securetoken.google.com/{project_id}",
+            )
+            if claims.get("email"):
+                return claims
+    except (requests.RequestException, jwt.PyJWTError, ValueError):
+        pass
+
+    try:
         import firebase_admin
         from firebase_admin import auth as firebase_auth
 
