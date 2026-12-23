@@ -3,8 +3,8 @@ services:
     name: study-ai
     runtime: python
     plan: free
-    buildCommand: npm --prefix frontend ci && npm --prefix frontend run build && python -m pip install -r backend/requirements.txt
-    startCommand: gunicorn --chdir backend app:app --bind 0.0.0.0:$PORT
+    buildCommand: if [ -f requirements.txt ]; then python -m pip install -r requirements.txt; elif [ -f backend/requirements.txt ]; then python -m pip install -r backend/requirements.txt; fi; if [ -d frontend ]; then npm --prefix frontend ci && npm --prefix frontend run build; elif [ -d ../frontend ]; then npm --prefix ../frontend ci && npm --prefix ../frontend run build; fi
+    startCommand: if [ -f app.py ]; then gunicorn app:app --bind 0.0.0.0:$PORT; else gunicorn --chdir backend app:app --bind 0.0.0.0:$PORT; fi
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.10
