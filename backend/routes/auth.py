@@ -125,6 +125,7 @@ def google_login():
 def _verify_firebase_id_token(id_token: str):
     project_id = os.getenv("FIREBASE_PROJECT_ID", "").strip()
     if not project_id:
+        print("[firebase-auth] FIREBASE_PROJECT_ID is not configured", flush=True)
         return None
 
     try:
@@ -149,8 +150,8 @@ def _verify_firebase_id_token(id_token: str):
             )
             if claims.get("email"):
                 return claims
-    except (requests.RequestException, jwt.PyJWTError, ValueError):
-        pass
+    except Exception as exc:
+        print(f"[firebase-auth] certificate verification failed: {type(exc).__name__}: {exc}", flush=True)
 
     try:
         import firebase_admin
@@ -163,8 +164,8 @@ def _verify_firebase_id_token(id_token: str):
         claims = firebase_auth.verify_id_token(id_token)
         if claims.get("aud") == project_id:
             return claims
-    except Exception:
-        pass
+    except Exception as exc:
+        print(f"[firebase-auth] firebase-admin verification failed: {type(exc).__name__}: {exc}", flush=True)
 
     try:
         verified = requests.get(
@@ -185,8 +186,10 @@ def _verify_firebase_id_token(id_token: str):
             and claims.get("email")
         ):
             return claims
-    except requests.RequestException:
+    except requests.RequestException as exc:
+        print(f"[firebase-auth] tokeninfo verification failed: {type(exc).__name__}: {exc}", flush=True)
         return None
+    print("[firebase-auth] tokeninfo/fallback claims did not match project or required claims", flush=True)
     return None
 
 
