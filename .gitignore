@@ -1,0 +1,12 @@
+frontend/.env
+backend/.env
+backend/firebase/*.json
+backend/firebase/*.pem
+frontend/node_modules/
+**/*firebase-adminsdk*.json
+**/service-account-key.json
+**/node_modules/
+backend/**/__pycache__/
+*.pyc
+.DS_Store
+.firebase/

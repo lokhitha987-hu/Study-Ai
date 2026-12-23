@@ -1,0 +1,2327 @@
+{
+  "users": [
+    {
+      "id": "usr_ca2ea144be",
+      "name": "Verify Student",
+      "email": "verify_student@gmail.com",
+      "password_hash": "scrypt:32768:8:1$0GLDcjQccAdvvAIp$014564e46418dacac964fa656f7605e22cbae0d94641d620c94435f98cf30e303f875ef586ecb05ce9dff384e7f020a66d12b781e0eeffc45460218e436ff59a",
+      "provider": "email",
+      "avatar_url": "",
+      "created_at": "2026-12-23T08:21:15.201863+00:00"
+    },
+    {
+      "id": "usr_a8fd8edc5e",
+      "name": "cuty",
+      "email": "samyuktha7535@gmail.com",
+      "password_hash": "",
+      "provider": "google",
+      "avatar_url": "",
+      "created_at": "2026-12-23T08:22:29.153285+00:00"
+    },
+    {
+      "id": "usr_b604c51a37",
+      "name": "Google Tester",
+      "email": "google.verify@gmail.com",
+      "password_hash": "",
+      "provider": "google",
+      "avatar_url": "",
+      "created_at": "2026-12-23T08:24:13.353579+00:00"
+    },
+    {
+      "id": "usr_921b29dfe1",
+      "name": "Bhushan",
+      "email": "kspb5757@gmail.com",
+      "password_hash": "",
+      "provider": "google",
+      "avatar_url": "",
+      "created_at": "2026-12-23T15:29:27.827646+00:00"
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat_a391a289fc",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Cellular Respiration & Oxidative Phosphorylation",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "style": "exam_prep",
+      "source_type": "notes",
+      "raw_text": "Oxidative phosphorylation takes place across the inner mitochondrial membrane and couples the electron transport chain (Complexes I-IV) to ATP synthesis via ATP synthase. NADH and FADH2 donate high-energy electrons, releasing energy used to pump protons (H+) from the mitochondrial matrix into the intermembrane space. This establishes an electrochemical proton-motive force. Protons flow back down their gradient through ATP synthase (chemiosmosis), driving phosphorylation of ADP to ATP. Oxygen is the final electron acceptor at Complex IV, forming water. Cyanide blocks Complex IV, halting both electron flow and ATP generation.",
+      "summary": {
+        "overview": "Oxidative phosphorylation is the final aerobic stage of cellular respiration, converting energy stored in NADH and FADH2 into roughly 26-28 ATP per glucose molecule through the electron transport chain and chemiosmosis across the inner mitochondrial membrane.",
+        "takeaways": [
+          "Complexes I, III, and IV pump H+ ions into the intermembrane space to build the proton-motive force.",
+          "FADH2 enters at Complex II (bypassing Complex I), yielding less ATP per molecule than NADH.",
+          "Oxygen serves as the terminal electron acceptor at Complex IV, combining with electrons and H+ to form H2O.",
+          "ATP synthase harnesses proton flow back into the matrix to phosphorylate ADP into ATP.",
+          "Uncouplers collapse the proton gradient, dissipating energy as heat instead of synthesizing ATP."
+        ],
+        "key_terms": [
+          {
+            "term": "Proton-Motive Force",
+            "definition": "Electrochemical gradient of H+ ions across the inner mitochondrial membrane."
+          },
+          {
+            "term": "Chemiosmosis",
+            "definition": "Movement of protons down their gradient through ATP synthase to produce ATP."
+          },
+          {
+            "term": "Complex IV",
+            "definition": "Cytochrome c oxidase; transfers electrons to O2 to produce water."
+          },
+          {
+            "term": "ATP Yield",
+            "definition": "Approximately 2.5 ATP per NADH and 1.5 ATP per FADH2."
+          }
+        ],
+        "exam_tips": [
+          "Know why inhibiting O2 or Complex IV stops the entire chain and the citric acid cycle indirectly.",
+          "Distinguish substrate-level phosphorylation (glycolysis/Krebs) from oxidative phosphorylation."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "mat_a8d29613e1",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Dynamic Programming & Memoization",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "style": "executive",
+      "source_type": "notes",
+      "raw_text": "Dynamic Programming (DP) solves complex problems exhibiting optimal substructure and overlapping subproblems. Top-down DP uses recursion plus memoization (caching computed states). Bottom-up DP uses tabulation, iteratively filling a table from base cases upward. Classic examples include 0/1 Knapsack, Longest Common Subsequence (LCS), Edit Distance, and Coin Change. Space optimization often reduces 2D tables to 1D rolling arrays when transitions depend only on the previous row.",
+      "summary": {
+        "overview": "Dynamic Programming transforms exponential brute-force recursion into polynomial-time algorithms by caching results of overlapping subproblems and leveraging optimal substructure.",
+        "takeaways": [
+          "Verify two properties before using DP: optimal substructure and overlapping subproblems.",
+          "Top-down memoization writes naturally from recurrence relations; bottom-up tabulation avoids recursion overhead.",
+          "Define state parameters clearly, then write the transition equation and base cases.",
+          "Rolling arrays frequently shrink space complexity from O(n*m) down to O(m)."
+        ],
+        "key_terms": [
+          {
+            "term": "Memoization",
+            "definition": "Top-down caching technique storing outputs of expensive recursive calls."
+          },
+          {
+            "term": "Tabulation",
+            "definition": "Bottom-up iterative construction of a DP table from base cases."
+          },
+          {
+            "term": "Optimal Substructure",
+            "definition": "An optimal solution to the problem contains optimal solutions to subproblems."
+          }
+        ],
+        "exam_tips": [
+          "Always trace the base case boundary (index 0 or empty string) to avoid off-by-one bugs.",
+          "State both time and space complexity in terms of number of states times transition cost."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "id": "mat_3db3cdcb96",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Price Elasticity & Market Equilibrium",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "style": "bullet",
+      "source_type": "notes",
+      "raw_text": "Price elasticity of demand measures the responsiveness of quantity demanded to a change in price: Ed = (% change in Qd) / (% change in P). Demand is elastic when |Ed| > 1, inelastic when |Ed| < 1, and unit elastic when |Ed| = 1. Determinants include availability of substitutes, necessity vs luxury, share of income, and time horizon. Total revenue moves inversely with price under elastic demand and directly with price under inelastic demand.",
+      "summary": {
+        "overview": "Price elasticity quantifies how sharply buyers and sellers adjust quantities when prices change, governing tax incidence, revenue optimization, and deadweight loss in markets.",
+        "takeaways": [
+          "Elastic demand (|Ed| > 1) means raising price lowers total revenue.",
+          "Inelastic demand (|Ed| < 1) means raising price raises total revenue.",
+          "More substitutes and longer time horizons make demand more elastic.",
+          "The less elastic side of the market bears a larger share of any per-unit tax."
+        ],
+        "key_terms": [
+          {
+            "term": "Elastic Demand",
+            "definition": "Quantity demanded changes proportionally more than price (|Ed| > 1)."
+          },
+          {
+            "term": "Tax Incidence",
+            "definition": "Distribution of tax burden between buyers and sellers based on relative elasticity."
+          },
+          {
+            "term": "Deadweight Loss",
+            "definition": "Loss in total surplus when market output falls below the efficient equilibrium."
+          }
+        ],
+        "exam_tips": [
+          "Use the midpoint method when computing percentage changes between two points on a curve."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "mat_a523fc2ffc",
+      "user_id": "usr_b604c51a37",
+      "title": "Cellular Respiration & Oxidative Phosphorylation",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "style": "exam_prep",
+      "source_type": "notes",
+      "raw_text": "Oxidative phosphorylation takes place across the inner mitochondrial membrane and couples the electron transport chain (Complexes I-IV) to ATP synthesis via ATP synthase. NADH and FADH2 donate high-energy electrons, releasing energy used to pump protons (H+) from the mitochondrial matrix into the intermembrane space. This establishes an electrochemical proton-motive force. Protons flow back down their gradient through ATP synthase (chemiosmosis), driving phosphorylation of ADP to ATP. Oxygen is the final electron acceptor at Complex IV, forming water. Cyanide blocks Complex IV, halting both electron flow and ATP generation.",
+      "summary": {
+        "overview": "Oxidative phosphorylation is the final aerobic stage of cellular respiration, converting energy stored in NADH and FADH2 into roughly 26-28 ATP per glucose molecule through the electron transport chain and chemiosmosis across the inner mitochondrial membrane.",
+        "takeaways": [
+          "Complexes I, III, and IV pump H+ ions into the intermembrane space to build the proton-motive force.",
+          "FADH2 enters at Complex II (bypassing Complex I), yielding less ATP per molecule than NADH.",
+          "Oxygen serves as the terminal electron acceptor at Complex IV, combining with electrons and H+ to form H2O.",
+          "ATP synthase harnesses proton flow back into the matrix to phosphorylate ADP into ATP.",
+          "Uncouplers collapse the proton gradient, dissipating energy as heat instead of synthesizing ATP."
+        ],
+        "key_terms": [
+          {
+            "term": "Proton-Motive Force",
+            "definition": "Electrochemical gradient of H+ ions across the inner mitochondrial membrane."
+          },
+          {
+            "term": "Chemiosmosis",
+            "definition": "Movement of protons down their gradient through ATP synthase to produce ATP."
+          },
+          {
+            "term": "Complex IV",
+            "definition": "Cytochrome c oxidase; transfers electrons to O2 to produce water."
+          },
+          {
+            "term": "ATP Yield",
+            "definition": "Approximately 2.5 ATP per NADH and 1.5 ATP per FADH2."
+          }
+        ],
+        "exam_tips": [
+          "Know why inhibiting O2 or Complex IV stops the entire chain and the citric acid cycle indirectly.",
+          "Distinguish substrate-level phosphorylation (glycolysis/Krebs) from oxidative phosphorylation."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "mat_08d3a9d920",
+      "user_id": "usr_b604c51a37",
+      "title": "Dynamic Programming & Memoization",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "style": "executive",
+      "source_type": "notes",
+      "raw_text": "Dynamic Programming (DP) solves complex problems exhibiting optimal substructure and overlapping subproblems. Top-down DP uses recursion plus memoization (caching computed states). Bottom-up DP uses tabulation, iteratively filling a table from base cases upward. Classic examples include 0/1 Knapsack, Longest Common Subsequence (LCS), Edit Distance, and Coin Change. Space optimization often reduces 2D tables to 1D rolling arrays when transitions depend only on the previous row.",
+      "summary": {
+        "overview": "Dynamic Programming transforms exponential brute-force recursion into polynomial-time algorithms by caching results of overlapping subproblems and leveraging optimal substructure.",
+        "takeaways": [
+          "Verify two properties before using DP: optimal substructure and overlapping subproblems.",
+          "Top-down memoization writes naturally from recurrence relations; bottom-up tabulation avoids recursion overhead.",
+          "Define state parameters clearly, then write the transition equation and base cases.",
+          "Rolling arrays frequently shrink space complexity from O(n*m) down to O(m)."
+        ],
+        "key_terms": [
+          {
+            "term": "Memoization",
+            "definition": "Top-down caching technique storing outputs of expensive recursive calls."
+          },
+          {
+            "term": "Tabulation",
+            "definition": "Bottom-up iterative construction of a DP table from base cases."
+          },
+          {
+            "term": "Optimal Substructure",
+            "definition": "An optimal solution to the problem contains optimal solutions to subproblems."
+          }
+        ],
+        "exam_tips": [
+          "Always trace the base case boundary (index 0 or empty string) to avoid off-by-one bugs.",
+          "State both time and space complexity in terms of number of states times transition cost."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "id": "mat_5c7ae61cc2",
+      "user_id": "usr_b604c51a37",
+      "title": "Price Elasticity & Market Equilibrium",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "style": "bullet",
+      "source_type": "notes",
+      "raw_text": "Price elasticity of demand measures the responsiveness of quantity demanded to a change in price: Ed = (% change in Qd) / (% change in P). Demand is elastic when |Ed| > 1, inelastic when |Ed| < 1, and unit elastic when |Ed| = 1. Determinants include availability of substitutes, necessity vs luxury, share of income, and time horizon. Total revenue moves inversely with price under elastic demand and directly with price under inelastic demand.",
+      "summary": {
+        "overview": "Price elasticity quantifies how sharply buyers and sellers adjust quantities when prices change, governing tax incidence, revenue optimization, and deadweight loss in markets.",
+        "takeaways": [
+          "Elastic demand (|Ed| > 1) means raising price lowers total revenue.",
+          "Inelastic demand (|Ed| < 1) means raising price raises total revenue.",
+          "More substitutes and longer time horizons make demand more elastic.",
+          "The less elastic side of the market bears a larger share of any per-unit tax."
+        ],
+        "key_terms": [
+          {
+            "term": "Elastic Demand",
+            "definition": "Quantity demanded changes proportionally more than price (|Ed| > 1)."
+          },
+          {
+            "term": "Tax Incidence",
+            "definition": "Distribution of tax burden between buyers and sellers based on relative elasticity."
+          },
+          {
+            "term": "Deadweight Loss",
+            "definition": "Loss in total surplus when market output falls below the efficient equilibrium."
+          }
+        ],
+        "exam_tips": [
+          "Use the midpoint method when computing percentage changes between two points on a curve."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "mat_7f49e3025d",
+      "user_id": "usr_ca2ea144be",
+      "title": "Cellular Respiration & Oxidative Phosphorylation",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "style": "exam_prep",
+      "source_type": "notes",
+      "raw_text": "Oxidative phosphorylation takes place across the inner mitochondrial membrane and couples the electron transport chain (Complexes I-IV) to ATP synthesis via ATP synthase. NADH and FADH2 donate high-energy electrons, releasing energy used to pump protons (H+) from the mitochondrial matrix into the intermembrane space. This establishes an electrochemical proton-motive force. Protons flow back down their gradient through ATP synthase (chemiosmosis), driving phosphorylation of ADP to ATP. Oxygen is the final electron acceptor at Complex IV, forming water. Cyanide blocks Complex IV, halting both electron flow and ATP generation.",
+      "summary": {
+        "overview": "Oxidative phosphorylation is the final aerobic stage of cellular respiration, converting energy stored in NADH and FADH2 into roughly 26-28 ATP per glucose molecule through the electron transport chain and chemiosmosis across the inner mitochondrial membrane.",
+        "takeaways": [
+          "Complexes I, III, and IV pump H+ ions into the intermembrane space to build the proton-motive force.",
+          "FADH2 enters at Complex II (bypassing Complex I), yielding less ATP per molecule than NADH.",
+          "Oxygen serves as the terminal electron acceptor at Complex IV, combining with electrons and H+ to form H2O.",
+          "ATP synthase harnesses proton flow back into the matrix to phosphorylate ADP into ATP.",
+          "Uncouplers collapse the proton gradient, dissipating energy as heat instead of synthesizing ATP."
+        ],
+        "key_terms": [
+          {
+            "term": "Proton-Motive Force",
+            "definition": "Electrochemical gradient of H+ ions across the inner mitochondrial membrane."
+          },
+          {
+            "term": "Chemiosmosis",
+            "definition": "Movement of protons down their gradient through ATP synthase to produce ATP."
+          },
+          {
+            "term": "Complex IV",
+            "definition": "Cytochrome c oxidase; transfers electrons to O2 to produce water."
+          },
+          {
+            "term": "ATP Yield",
+            "definition": "Approximately 2.5 ATP per NADH and 1.5 ATP per FADH2."
+          }
+        ],
+        "exam_tips": [
+          "Know why inhibiting O2 or Complex IV stops the entire chain and the citric acid cycle indirectly.",
+          "Distinguish substrate-level phosphorylation (glycolysis/Krebs) from oxidative phosphorylation."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "mat_05d7827410",
+      "user_id": "usr_ca2ea144be",
+      "title": "Dynamic Programming & Memoization",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "style": "executive",
+      "source_type": "notes",
+      "raw_text": "Dynamic Programming (DP) solves complex problems exhibiting optimal substructure and overlapping subproblems. Top-down DP uses recursion plus memoization (caching computed states). Bottom-up DP uses tabulation, iteratively filling a table from base cases upward. Classic examples include 0/1 Knapsack, Longest Common Subsequence (LCS), Edit Distance, and Coin Change. Space optimization often reduces 2D tables to 1D rolling arrays when transitions depend only on the previous row.",
+      "summary": {
+        "overview": "Dynamic Programming transforms exponential brute-force recursion into polynomial-time algorithms by caching results of overlapping subproblems and leveraging optimal substructure.",
+        "takeaways": [
+          "Verify two properties before using DP: optimal substructure and overlapping subproblems.",
+          "Top-down memoization writes naturally from recurrence relations; bottom-up tabulation avoids recursion overhead.",
+          "Define state parameters clearly, then write the transition equation and base cases.",
+          "Rolling arrays frequently shrink space complexity from O(n*m) down to O(m)."
+        ],
+        "key_terms": [
+          {
+            "term": "Memoization",
+            "definition": "Top-down caching technique storing outputs of expensive recursive calls."
+          },
+          {
+            "term": "Tabulation",
+            "definition": "Bottom-up iterative construction of a DP table from base cases."
+          },
+          {
+            "term": "Optimal Substructure",
+            "definition": "An optimal solution to the problem contains optimal solutions to subproblems."
+          }
+        ],
+        "exam_tips": [
+          "Always trace the base case boundary (index 0 or empty string) to avoid off-by-one bugs.",
+          "State both time and space complexity in terms of number of states times transition cost."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "id": "mat_166ced9353",
+      "user_id": "usr_ca2ea144be",
+      "title": "Price Elasticity & Market Equilibrium",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "style": "bullet",
+      "source_type": "notes",
+      "raw_text": "Price elasticity of demand measures the responsiveness of quantity demanded to a change in price: Ed = (% change in Qd) / (% change in P). Demand is elastic when |Ed| > 1, inelastic when |Ed| < 1, and unit elastic when |Ed| = 1. Determinants include availability of substitutes, necessity vs luxury, share of income, and time horizon. Total revenue moves inversely with price under elastic demand and directly with price under inelastic demand.",
+      "summary": {
+        "overview": "Price elasticity quantifies how sharply buyers and sellers adjust quantities when prices change, governing tax incidence, revenue optimization, and deadweight loss in markets.",
+        "takeaways": [
+          "Elastic demand (|Ed| > 1) means raising price lowers total revenue.",
+          "Inelastic demand (|Ed| < 1) means raising price raises total revenue.",
+          "More substitutes and longer time horizons make demand more elastic.",
+          "The less elastic side of the market bears a larger share of any per-unit tax."
+        ],
+        "key_terms": [
+          {
+            "term": "Elastic Demand",
+            "definition": "Quantity demanded changes proportionally more than price (|Ed| > 1)."
+          },
+          {
+            "term": "Tax Incidence",
+            "definition": "Distribution of tax burden between buyers and sellers based on relative elasticity."
+          },
+          {
+            "term": "Deadweight Loss",
+            "definition": "Loss in total surplus when market output falls below the efficient equilibrium."
+          }
+        ],
+        "exam_tips": [
+          "Use the midpoint method when computing percentage changes between two points on a curve."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "mat_430343800f",
+      "user_id": "usr_921b29dfe1",
+      "title": "Cellular Respiration & Oxidative Phosphorylation",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "style": "exam_prep",
+      "source_type": "notes",
+      "raw_text": "Oxidative phosphorylation takes place across the inner mitochondrial membrane and couples the electron transport chain (Complexes I-IV) to ATP synthesis via ATP synthase. NADH and FADH2 donate high-energy electrons, releasing energy used to pump protons (H+) from the mitochondrial matrix into the intermembrane space. This establishes an electrochemical proton-motive force. Protons flow back down their gradient through ATP synthase (chemiosmosis), driving phosphorylation of ADP to ATP. Oxygen is the final electron acceptor at Complex IV, forming water. Cyanide blocks Complex IV, halting both electron flow and ATP generation.",
+      "summary": {
+        "overview": "Oxidative phosphorylation is the final aerobic stage of cellular respiration, converting energy stored in NADH and FADH2 into roughly 26-28 ATP per glucose molecule through the electron transport chain and chemiosmosis across the inner mitochondrial membrane.",
+        "takeaways": [
+          "Complexes I, III, and IV pump H+ ions into the intermembrane space to build the proton-motive force.",
+          "FADH2 enters at Complex II (bypassing Complex I), yielding less ATP per molecule than NADH.",
+          "Oxygen serves as the terminal electron acceptor at Complex IV, combining with electrons and H+ to form H2O.",
+          "ATP synthase harnesses proton flow back into the matrix to phosphorylate ADP into ATP.",
+          "Uncouplers collapse the proton gradient, dissipating energy as heat instead of synthesizing ATP."
+        ],
+        "key_terms": [
+          {
+            "term": "Proton-Motive Force",
+            "definition": "Electrochemical gradient of H+ ions across the inner mitochondrial membrane."
+          },
+          {
+            "term": "Chemiosmosis",
+            "definition": "Movement of protons down their gradient through ATP synthase to produce ATP."
+          },
+          {
+            "term": "Complex IV",
+            "definition": "Cytochrome c oxidase; transfers electrons to O2 to produce water."
+          },
+          {
+            "term": "ATP Yield",
+            "definition": "Approximately 2.5 ATP per NADH and 1.5 ATP per FADH2."
+          }
+        ],
+        "exam_tips": [
+          "Know why inhibiting O2 or Complex IV stops the entire chain and the citric acid cycle indirectly.",
+          "Distinguish substrate-level phosphorylation (glycolysis/Krebs) from oxidative phosphorylation."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "mat_6455bb892f",
+      "user_id": "usr_921b29dfe1",
+      "title": "Dynamic Programming & Memoization",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "style": "executive",
+      "source_type": "notes",
+      "raw_text": "Dynamic Programming (DP) solves complex problems exhibiting optimal substructure and overlapping subproblems. Top-down DP uses recursion plus memoization (caching computed states). Bottom-up DP uses tabulation, iteratively filling a table from base cases upward. Classic examples include 0/1 Knapsack, Longest Common Subsequence (LCS), Edit Distance, and Coin Change. Space optimization often reduces 2D tables to 1D rolling arrays when transitions depend only on the previous row.",
+      "summary": {
+        "overview": "Dynamic Programming transforms exponential brute-force recursion into polynomial-time algorithms by caching results of overlapping subproblems and leveraging optimal substructure.",
+        "takeaways": [
+          "Verify two properties before using DP: optimal substructure and overlapping subproblems.",
+          "Top-down memoization writes naturally from recurrence relations; bottom-up tabulation avoids recursion overhead.",
+          "Define state parameters clearly, then write the transition equation and base cases.",
+          "Rolling arrays frequently shrink space complexity from O(n*m) down to O(m)."
+        ],
+        "key_terms": [
+          {
+            "term": "Memoization",
+            "definition": "Top-down caching technique storing outputs of expensive recursive calls."
+          },
+          {
+            "term": "Tabulation",
+            "definition": "Bottom-up iterative construction of a DP table from base cases."
+          },
+          {
+            "term": "Optimal Substructure",
+            "definition": "An optimal solution to the problem contains optimal solutions to subproblems."
+          }
+        ],
+        "exam_tips": [
+          "Always trace the base case boundary (index 0 or empty string) to avoid off-by-one bugs.",
+          "State both time and space complexity in terms of number of states times transition cost."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "id": "mat_3373c909a4",
+      "user_id": "usr_921b29dfe1",
+      "title": "Price Elasticity & Market Equilibrium",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "style": "bullet",
+      "source_type": "notes",
+      "raw_text": "Price elasticity of demand measures the responsiveness of quantity demanded to a change in price: Ed = (% change in Qd) / (% change in P). Demand is elastic when |Ed| > 1, inelastic when |Ed| < 1, and unit elastic when |Ed| = 1. Determinants include availability of substitutes, necessity vs luxury, share of income, and time horizon. Total revenue moves inversely with price under elastic demand and directly with price under inelastic demand.",
+      "summary": {
+        "overview": "Price elasticity quantifies how sharply buyers and sellers adjust quantities when prices change, governing tax incidence, revenue optimization, and deadweight loss in markets.",
+        "takeaways": [
+          "Elastic demand (|Ed| > 1) means raising price lowers total revenue.",
+          "Inelastic demand (|Ed| < 1) means raising price raises total revenue.",
+          "More substitutes and longer time horizons make demand more elastic.",
+          "The less elastic side of the market bears a larger share of any per-unit tax."
+        ],
+        "key_terms": [
+          {
+            "term": "Elastic Demand",
+            "definition": "Quantity demanded changes proportionally more than price (|Ed| > 1)."
+          },
+          {
+            "term": "Tax Incidence",
+            "definition": "Distribution of tax burden between buyers and sellers based on relative elasticity."
+          },
+          {
+            "term": "Deadweight Loss",
+            "definition": "Loss in total surplus when market output falls below the efficient equilibrium."
+          }
+        ],
+        "exam_tips": [
+          "Use the midpoint method when computing percentage changes between two points on a curve."
+        ]
+      },
+      "ai_mode": "seed",
+      "created_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "mat_d689fdb1ba",
+      "user_id": "usr_921b29dfe1",
+      "title": "python",
+      "subject": "Computer Science",
+      "topic": "python",
+      "style": "exam_prep",
+      "source_type": "notes",
+      "raw_text": "Loki@2007",
+      "summary": {
+        "overview": "Structured study overview for python in Computer Science.",
+        "takeaways": [
+          "Master the core definitions and mechanisms of python."
+        ],
+        "key_terms": [
+          {
+            "term": "python",
+            "definition": "Primary topic for this Computer Science note set."
+          }
+        ],
+        "exam_tips": [
+          "Practice explaining python out loud without looking at your notes."
+        ]
+      },
+      "ai_mode": "demo",
+      "created_at": "2026-12-23T15:30:10.514514+00:00"
+    }
+  ],
+  "decks": [
+    {
+      "id": "deck_9fa14293b5",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Oxidative Phosphorylation & ETC",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "material_id": "mat_a391a289fc",
+      "description": "High-yield cards covering Complexes I-IV, proton-motive force, ATP synthase, and inhibitors.",
+      "created_at": "2026-12-18T15:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_395aa1dfd7",
+          "front": "What is the final electron acceptor in the mitochondrial electron transport chain?",
+          "back": "Molecular oxygen (O2) at Complex IV, combining with electrons and protons to form H2O.",
+          "hint": "Occurs at cytochrome c oxidase.",
+          "ease": 2.3,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_5d60790d9b",
+          "front": "Why does FADH2 yield less ATP than NADH during oxidative phosphorylation?",
+          "back": "FADH2 donates electrons to Complex II instead of Complex I, so fewer protons are pumped into the intermembrane space.",
+          "hint": "Compare Complexes I and II.",
+          "ease": 2.1,
+          "interval": 1,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_30af6e104b",
+          "front": "How do uncoupling proteins (like thermogenin) affect ATP production and body temperature?",
+          "back": "They allow H+ ions to bypass ATP synthase back into the matrix, decreasing ATP synthesis and releasing energy as heat.",
+          "hint": "Think brown adipose tissue.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-22",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-21T10:00:00+00:00"
+        },
+        {
+          "id": "card_e1b08501c6",
+          "front": "What are the approximate ATP yields per NADH and per FADH2?",
+          "back": "About 2.5 ATP per NADH and 1.5 ATP per FADH2.",
+          "hint": "Half-integer modern textbook values.",
+          "ease": 2.5,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-24",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_bcd4c466a4",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Dynamic Programming Essentials",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "material_id": "mat_a8d29613e1",
+      "description": "Core DP concepts, state transitions, memoization vs tabulation, and space optimizations.",
+      "created_at": "2026-12-20T12:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_9328cc0319",
+          "front": "Which two problem properties indicate Dynamic Programming can be applied?",
+          "back": "Optimal substructure and overlapping subproblems.",
+          "hint": "Both must hold for DP to beat divide-and-conquer.",
+          "ease": 2.7,
+          "interval": 6,
+          "repetitions": 3,
+          "due_date": "2026-12-26",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-20T14:00:00+00:00"
+        },
+        {
+          "id": "card_872e563b96",
+          "front": "What is the key difference between memoization and tabulation?",
+          "back": "Memoization is top-down recursion with caching; tabulation is bottom-up iterative filling of a DP table.",
+          "hint": "Stack frames vs loops.",
+          "ease": 2.6,
+          "interval": 4,
+          "repetitions": 2,
+          "due_date": "2026-12-23",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T11:00:00+00:00"
+        },
+        {
+          "id": "card_bd4bb69cf9",
+          "front": "What is the time complexity of the classic 0/1 Knapsack DP algorithm?",
+          "back": "O(n * W), where n is the number of items and W is the knapsack capacity (pseudo-polynomial).",
+          "hint": "Rows x Columns.",
+          "ease": 2.5,
+          "interval": 2,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_75829f469c",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Microeconomics: Elasticity & Surplus",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "material_id": "mat_3db3cdcb96",
+      "description": "Demand elasticity rules, total revenue test, and tax burden intuition.",
+      "created_at": "2026-12-21T17:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_6428b18715",
+          "front": "If demand is price elastic (|Ed| > 1), what happens to total revenue when price increases?",
+          "back": "Total revenue decreases because quantity demanded falls proportionally more than the price rises.",
+          "hint": "TR = P x Q.",
+          "ease": 2.6,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-25",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-22T17:00:00+00:00"
+        },
+        {
+          "id": "card_ae1a5814f9",
+          "front": "Who bears more of a per-unit excise tax between buyers and sellers?",
+          "back": "The more inelastic side of the market bears the larger share of the tax burden.",
+          "hint": "Harder to walk away from the market.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T18:00:00+00:00"
+        },
+        {
+          "id": "card_f512daee36",
+          "front": "Why does demand become more elastic over a longer time horizon?",
+          "back": "Consumers have more time to discover substitutes and adjust consumption habits.",
+          "hint": "Example: gasoline prices.",
+          "ease": 2.5,
+          "interval": 5,
+          "repetitions": 2,
+          "due_date": "2026-12-27",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_3bf2fcd530",
+      "user_id": "usr_b604c51a37",
+      "title": "Oxidative Phosphorylation & ETC",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "material_id": "mat_a523fc2ffc",
+      "description": "High-yield cards covering Complexes I-IV, proton-motive force, ATP synthase, and inhibitors.",
+      "created_at": "2026-12-18T15:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_40bbac58b5",
+          "front": "What is the final electron acceptor in the mitochondrial electron transport chain?",
+          "back": "Molecular oxygen (O2) at Complex IV, combining with electrons and protons to form H2O.",
+          "hint": "Occurs at cytochrome c oxidase.",
+          "ease": 2.3,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_a33076b8a8",
+          "front": "Why does FADH2 yield less ATP than NADH during oxidative phosphorylation?",
+          "back": "FADH2 donates electrons to Complex II instead of Complex I, so fewer protons are pumped into the intermembrane space.",
+          "hint": "Compare Complexes I and II.",
+          "ease": 2.1,
+          "interval": 1,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_c60d5ba837",
+          "front": "How do uncoupling proteins (like thermogenin) affect ATP production and body temperature?",
+          "back": "They allow H+ ions to bypass ATP synthase back into the matrix, decreasing ATP synthesis and releasing energy as heat.",
+          "hint": "Think brown adipose tissue.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-22",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-21T10:00:00+00:00"
+        },
+        {
+          "id": "card_3bc8c8b2ed",
+          "front": "What are the approximate ATP yields per NADH and per FADH2?",
+          "back": "About 2.5 ATP per NADH and 1.5 ATP per FADH2.",
+          "hint": "Half-integer modern textbook values.",
+          "ease": 2.5,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-24",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_ac91215b43",
+      "user_id": "usr_b604c51a37",
+      "title": "Dynamic Programming Essentials",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "material_id": "mat_08d3a9d920",
+      "description": "Core DP concepts, state transitions, memoization vs tabulation, and space optimizations.",
+      "created_at": "2026-12-20T12:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_5b735fb2c4",
+          "front": "Which two problem properties indicate Dynamic Programming can be applied?",
+          "back": "Optimal substructure and overlapping subproblems.",
+          "hint": "Both must hold for DP to beat divide-and-conquer.",
+          "ease": 2.7,
+          "interval": 6,
+          "repetitions": 3,
+          "due_date": "2026-12-26",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-20T14:00:00+00:00"
+        },
+        {
+          "id": "card_5219945528",
+          "front": "What is the key difference between memoization and tabulation?",
+          "back": "Memoization is top-down recursion with caching; tabulation is bottom-up iterative filling of a DP table.",
+          "hint": "Stack frames vs loops.",
+          "ease": 2.6,
+          "interval": 4,
+          "repetitions": 2,
+          "due_date": "2026-12-23",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T11:00:00+00:00"
+        },
+        {
+          "id": "card_66bad74a9e",
+          "front": "What is the time complexity of the classic 0/1 Knapsack DP algorithm?",
+          "back": "O(n * W), where n is the number of items and W is the knapsack capacity (pseudo-polynomial).",
+          "hint": "Rows x Columns.",
+          "ease": 2.5,
+          "interval": 2,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_d9fe51ea4b",
+      "user_id": "usr_b604c51a37",
+      "title": "Microeconomics: Elasticity & Surplus",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "material_id": "mat_5c7ae61cc2",
+      "description": "Demand elasticity rules, total revenue test, and tax burden intuition.",
+      "created_at": "2026-12-21T17:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_4ab0e5a7a6",
+          "front": "If demand is price elastic (|Ed| > 1), what happens to total revenue when price increases?",
+          "back": "Total revenue decreases because quantity demanded falls proportionally more than the price rises.",
+          "hint": "TR = P x Q.",
+          "ease": 2.6,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-25",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-22T17:00:00+00:00"
+        },
+        {
+          "id": "card_8fff8c0d15",
+          "front": "Who bears more of a per-unit excise tax between buyers and sellers?",
+          "back": "The more inelastic side of the market bears the larger share of the tax burden.",
+          "hint": "Harder to walk away from the market.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T18:00:00+00:00"
+        },
+        {
+          "id": "card_dcf4dff6f7",
+          "front": "Why does demand become more elastic over a longer time horizon?",
+          "back": "Consumers have more time to discover substitutes and adjust consumption habits.",
+          "hint": "Example: gasoline prices.",
+          "ease": 2.5,
+          "interval": 5,
+          "repetitions": 2,
+          "due_date": "2026-12-27",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_3b14991f5c",
+      "user_id": "usr_ca2ea144be",
+      "title": "Oxidative Phosphorylation & ETC",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "material_id": "mat_7f49e3025d",
+      "description": "High-yield cards covering Complexes I-IV, proton-motive force, ATP synthase, and inhibitors.",
+      "created_at": "2026-12-18T15:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_df41a18971",
+          "front": "What is the final electron acceptor in the mitochondrial electron transport chain?",
+          "back": "Molecular oxygen (O2) at Complex IV, combining with electrons and protons to form H2O.",
+          "hint": "Occurs at cytochrome c oxidase.",
+          "ease": 2.3,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_f1abf363a8",
+          "front": "Why does FADH2 yield less ATP than NADH during oxidative phosphorylation?",
+          "back": "FADH2 donates electrons to Complex II instead of Complex I, so fewer protons are pumped into the intermembrane space.",
+          "hint": "Compare Complexes I and II.",
+          "ease": 2.1,
+          "interval": 1,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_c01b8f720a",
+          "front": "How do uncoupling proteins (like thermogenin) affect ATP production and body temperature?",
+          "back": "They allow H+ ions to bypass ATP synthase back into the matrix, decreasing ATP synthesis and releasing energy as heat.",
+          "hint": "Think brown adipose tissue.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-22",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-21T10:00:00+00:00"
+        },
+        {
+          "id": "card_a67f4eb860",
+          "front": "What are the approximate ATP yields per NADH and per FADH2?",
+          "back": "About 2.5 ATP per NADH and 1.5 ATP per FADH2.",
+          "hint": "Half-integer modern textbook values.",
+          "ease": 2.5,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-24",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_6e9a1dbb57",
+      "user_id": "usr_ca2ea144be",
+      "title": "Dynamic Programming Essentials",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "material_id": "mat_05d7827410",
+      "description": "Core DP concepts, state transitions, memoization vs tabulation, and space optimizations.",
+      "created_at": "2026-12-20T12:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_af2206cd3e",
+          "front": "Which two problem properties indicate Dynamic Programming can be applied?",
+          "back": "Optimal substructure and overlapping subproblems.",
+          "hint": "Both must hold for DP to beat divide-and-conquer.",
+          "ease": 2.7,
+          "interval": 6,
+          "repetitions": 3,
+          "due_date": "2026-12-26",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-20T14:00:00+00:00"
+        },
+        {
+          "id": "card_991278a1c1",
+          "front": "What is the key difference between memoization and tabulation?",
+          "back": "Memoization is top-down recursion with caching; tabulation is bottom-up iterative filling of a DP table.",
+          "hint": "Stack frames vs loops.",
+          "ease": 2.6,
+          "interval": 4,
+          "repetitions": 2,
+          "due_date": "2026-12-23",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T11:00:00+00:00"
+        },
+        {
+          "id": "card_9de2a15880",
+          "front": "What is the time complexity of the classic 0/1 Knapsack DP algorithm?",
+          "back": "O(n * W), where n is the number of items and W is the knapsack capacity (pseudo-polynomial).",
+          "hint": "Rows x Columns.",
+          "ease": 2.5,
+          "interval": 2,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_5c83a88816",
+      "user_id": "usr_ca2ea144be",
+      "title": "Microeconomics: Elasticity & Surplus",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "material_id": "mat_166ced9353",
+      "description": "Demand elasticity rules, total revenue test, and tax burden intuition.",
+      "created_at": "2026-12-21T17:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_67c5bcb35b",
+          "front": "If demand is price elastic (|Ed| > 1), what happens to total revenue when price increases?",
+          "back": "Total revenue decreases because quantity demanded falls proportionally more than the price rises.",
+          "hint": "TR = P x Q.",
+          "ease": 2.6,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-25",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-22T17:00:00+00:00"
+        },
+        {
+          "id": "card_d777dc1844",
+          "front": "Who bears more of a per-unit excise tax between buyers and sellers?",
+          "back": "The more inelastic side of the market bears the larger share of the tax burden.",
+          "hint": "Harder to walk away from the market.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T18:00:00+00:00"
+        },
+        {
+          "id": "card_69a4e02451",
+          "front": "Why does demand become more elastic over a longer time horizon?",
+          "back": "Consumers have more time to discover substitutes and adjust consumption habits.",
+          "hint": "Example: gasoline prices.",
+          "ease": 2.5,
+          "interval": 5,
+          "repetitions": 2,
+          "due_date": "2026-12-27",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_443cf186bc",
+      "user_id": "usr_921b29dfe1",
+      "title": "Oxidative Phosphorylation & ETC",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "material_id": "mat_430343800f",
+      "description": "High-yield cards covering Complexes I-IV, proton-motive force, ATP synthase, and inhibitors.",
+      "created_at": "2026-12-18T15:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_fb914fb830",
+          "front": "What is the final electron acceptor in the mitochondrial electron transport chain?",
+          "back": "Molecular oxygen (O2) at Complex IV, combining with electrons and protons to form H2O.",
+          "hint": "Occurs at cytochrome c oxidase.",
+          "ease": 2.3,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_005911e759",
+          "front": "Why does FADH2 yield less ATP than NADH during oxidative phosphorylation?",
+          "back": "FADH2 donates electrons to Complex II instead of Complex I, so fewer protons are pumped into the intermembrane space.",
+          "hint": "Compare Complexes I and II.",
+          "ease": 2.1,
+          "interval": 1,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": 2,
+          "last_reviewed": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "id": "card_84d21ece72",
+          "front": "How do uncoupling proteins (like thermogenin) affect ATP production and body temperature?",
+          "back": "They allow H+ ions to bypass ATP synthase back into the matrix, decreasing ATP synthesis and releasing energy as heat.",
+          "hint": "Think brown adipose tissue.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-22",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-21T10:00:00+00:00"
+        },
+        {
+          "id": "card_f1a890081f",
+          "front": "What are the approximate ATP yields per NADH and per FADH2?",
+          "back": "About 2.5 ATP per NADH and 1.5 ATP per FADH2.",
+          "hint": "Half-integer modern textbook values.",
+          "ease": 2.5,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-24",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_aac6d82189",
+      "user_id": "usr_921b29dfe1",
+      "title": "Dynamic Programming Essentials",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "material_id": "mat_6455bb892f",
+      "description": "Core DP concepts, state transitions, memoization vs tabulation, and space optimizations.",
+      "created_at": "2026-12-20T12:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_f564aad36f",
+          "front": "Which two problem properties indicate Dynamic Programming can be applied?",
+          "back": "Optimal substructure and overlapping subproblems.",
+          "hint": "Both must hold for DP to beat divide-and-conquer.",
+          "ease": 2.7,
+          "interval": 6,
+          "repetitions": 3,
+          "due_date": "2026-12-26",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-20T14:00:00+00:00"
+        },
+        {
+          "id": "card_408d781022",
+          "front": "What is the key difference between memoization and tabulation?",
+          "back": "Memoization is top-down recursion with caching; tabulation is bottom-up iterative filling of a DP table.",
+          "hint": "Stack frames vs loops.",
+          "ease": 2.6,
+          "interval": 4,
+          "repetitions": 2,
+          "due_date": "2026-12-23",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T11:00:00+00:00"
+        },
+        {
+          "id": "card_e2560fd1de",
+          "front": "What is the time complexity of the classic 0/1 Knapsack DP algorithm?",
+          "back": "O(n * W), where n is the number of items and W is the knapsack capacity (pseudo-polynomial).",
+          "hint": "Rows x Columns.",
+          "ease": 2.5,
+          "interval": 2,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_b44d8ab6b6",
+      "user_id": "usr_921b29dfe1",
+      "title": "Microeconomics: Elasticity & Surplus",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "material_id": "mat_3373c909a4",
+      "description": "Demand elasticity rules, total revenue test, and tax burden intuition.",
+      "created_at": "2026-12-21T17:00:00+00:00",
+      "cards": [
+        {
+          "id": "card_1f2cf8f8a8",
+          "front": "If demand is price elastic (|Ed| > 1), what happens to total revenue when price increases?",
+          "back": "Total revenue decreases because quantity demanded falls proportionally more than the price rises.",
+          "hint": "TR = P x Q.",
+          "ease": 2.6,
+          "interval": 3,
+          "repetitions": 2,
+          "due_date": "2026-12-25",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-22T17:00:00+00:00"
+        },
+        {
+          "id": "card_0ab0306db1",
+          "front": "Who bears more of a per-unit excise tax between buyers and sellers?",
+          "back": "The more inelastic side of the market bears the larger share of the tax burden.",
+          "hint": "Harder to walk away from the market.",
+          "ease": 2.4,
+          "interval": 1,
+          "repetitions": 1,
+          "due_date": "2026-12-23",
+          "last_quality": 3,
+          "last_reviewed": "2026-12-22T18:00:00+00:00"
+        },
+        {
+          "id": "card_c0c6ce72c9",
+          "front": "Why does demand become more elastic over a longer time horizon?",
+          "back": "Consumers have more time to discover substitutes and adjust consumption habits.",
+          "hint": "Example: gasoline prices.",
+          "ease": 2.5,
+          "interval": 5,
+          "repetitions": 2,
+          "due_date": "2026-12-27",
+          "last_quality": 4,
+          "last_reviewed": "2026-12-21T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "deck_da41e22059",
+      "user_id": "usr_921b29dfe1",
+      "title": "python Deck",
+      "subject": "Computer Science",
+      "topic": "python",
+      "material_id": "",
+      "description": "AI-curated deck \u2022 5 active-recall cards.",
+      "ai_mode": "demo",
+      "created_at": "2026-12-23T15:29:55.099685+00:00",
+      "cards": [
+        {
+          "id": "card_6364265d8e",
+          "front": "What is the core principle behind python?",
+          "back": "python organizes fundamental mechanisms and problem-solving patterns in Computer Science.",
+          "hint": "Focus on the main definition.",
+          "ease": 2.5,
+          "interval": 0,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": null,
+          "last_reviewed": null
+        },
+        {
+          "id": "card_4d6c5da90a",
+          "front": "Why is python important in Computer Science exams?",
+          "back": "It connects foundational theory to applied analysis and multi-step reasoning.",
+          "hint": "Think cause and effect.",
+          "ease": 2.5,
+          "interval": 0,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": null,
+          "last_reviewed": null
+        },
+        {
+          "id": "card_dd61ad30cb",
+          "front": "What is a common misconception about python?",
+          "back": "Confusing surface terminology with the underlying conditions or constraints of python.",
+          "hint": "Check boundary assumptions.",
+          "ease": 2.5,
+          "interval": 0,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": null,
+          "last_reviewed": null
+        },
+        {
+          "id": "card_618d05542e",
+          "front": "Key application #4 of python?",
+          "back": "Apply the structured steps of python to solve unfamiliar Computer Science problems.",
+          "hint": "Recall worked examples.",
+          "ease": 2.5,
+          "interval": 0,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": null,
+          "last_reviewed": null
+        },
+        {
+          "id": "card_0e39c59108",
+          "front": "Key application #5 of python?",
+          "back": "Apply the structured steps of python to solve unfamiliar Computer Science problems.",
+          "hint": "Recall worked examples.",
+          "ease": 2.5,
+          "interval": 0,
+          "repetitions": 0,
+          "due_date": "2026-12-23",
+          "last_quality": null,
+          "last_reviewed": null
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_66d03585e4",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "difficulty": "medium",
+      "material_id": "mat_a391a289fc",
+      "created_at": "2026-12-19T13:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which complex accepts electrons directly from FADH2?",
+          "options": [
+            "Complex I",
+            "Complex II",
+            "Complex III",
+            "Complex IV"
+          ],
+          "answer_index": 1,
+          "explanation": "FADH2 enters the electron transport chain at Complex II (succinate dehydrogenase), bypassing Complex I."
+        },
+        {
+          "id": "q2",
+          "question": "Where are protons (H+) pumped to establish the proton-motive force?",
+          "options": [
+            "Cytosol",
+            "Mitochondrial matrix",
+            "Intermembrane space",
+            "Endoplasmic reticulum"
+          ],
+          "answer_index": 2,
+          "explanation": "Complexes I, III, and IV pump H+ from the matrix into the intermembrane space."
+        },
+        {
+          "id": "q3",
+          "question": "Cyanide primarily inhibits which component of cellular respiration?",
+          "options": [
+            "ATP synthase",
+            "Complex I",
+            "Complex IV",
+            "Hexokinase"
+          ],
+          "answer_index": 2,
+          "explanation": "Cyanide binds cytochrome c oxidase (Complex IV), preventing electron transfer to oxygen."
+        },
+        {
+          "id": "q4",
+          "question": "What drives ATP synthesis as protons flow through ATP synthase?",
+          "options": [
+            "Direct oxidation of glucose",
+            "Electrochemical proton gradient",
+            "Release of CO2",
+            "Hydrolysis of NADH"
+          ],
+          "answer_index": 1,
+          "explanation": "Chemiosmosis couples the downhill flow of H+ ions down the electrochemical gradient to ADP phosphorylation."
+        }
+      ]
+    },
+    {
+      "id": "quiz_0a3ba809cb",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "difficulty": "medium",
+      "material_id": "mat_a8d29613e1",
+      "created_at": "2026-12-21T10:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which approach avoids recursion call-stack overhead?",
+          "options": [
+            "Top-down memoization",
+            "Bottom-up tabulation",
+            "Naive recursion",
+            "Backtracking"
+          ],
+          "answer_index": 1,
+          "explanation": "Tabulation iteratively fills a table from base cases using loops, avoiding recursion depth limits."
+        },
+        {
+          "id": "q2",
+          "question": "What defines overlapping subproblems?",
+          "options": [
+            "Subproblems are solved in parallel",
+            "The same subproblems are recomputed multiple times",
+            "Subproblems share the same array index",
+            "Solutions only depend on greedy choices"
+          ],
+          "answer_index": 1,
+          "explanation": "DP improves efficiency specifically by caching subproblems that recur repeatedly."
+        },
+        {
+          "id": "q3",
+          "question": "When can a 2D DP table often be compressed into a 1D rolling array?",
+          "options": [
+            "Never",
+            "When transitions only read from the current and previous row",
+            "Only for graph problems",
+            "When memoization is disabled"
+          ],
+          "answer_index": 1,
+          "explanation": "If row i only depends on row i-1, earlier rows can be discarded safely."
+        }
+      ]
+    },
+    {
+      "id": "quiz_7ece029dc7",
+      "user_id": "usr_b604c51a37",
+      "title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "difficulty": "medium",
+      "material_id": "mat_a523fc2ffc",
+      "created_at": "2026-12-19T13:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which complex accepts electrons directly from FADH2?",
+          "options": [
+            "Complex I",
+            "Complex II",
+            "Complex III",
+            "Complex IV"
+          ],
+          "answer_index": 1,
+          "explanation": "FADH2 enters the electron transport chain at Complex II (succinate dehydrogenase), bypassing Complex I."
+        },
+        {
+          "id": "q2",
+          "question": "Where are protons (H+) pumped to establish the proton-motive force?",
+          "options": [
+            "Cytosol",
+            "Mitochondrial matrix",
+            "Intermembrane space",
+            "Endoplasmic reticulum"
+          ],
+          "answer_index": 2,
+          "explanation": "Complexes I, III, and IV pump H+ from the matrix into the intermembrane space."
+        },
+        {
+          "id": "q3",
+          "question": "Cyanide primarily inhibits which component of cellular respiration?",
+          "options": [
+            "ATP synthase",
+            "Complex I",
+            "Complex IV",
+            "Hexokinase"
+          ],
+          "answer_index": 2,
+          "explanation": "Cyanide binds cytochrome c oxidase (Complex IV), preventing electron transfer to oxygen."
+        },
+        {
+          "id": "q4",
+          "question": "What drives ATP synthesis as protons flow through ATP synthase?",
+          "options": [
+            "Direct oxidation of glucose",
+            "Electrochemical proton gradient",
+            "Release of CO2",
+            "Hydrolysis of NADH"
+          ],
+          "answer_index": 1,
+          "explanation": "Chemiosmosis couples the downhill flow of H+ ions down the electrochemical gradient to ADP phosphorylation."
+        }
+      ]
+    },
+    {
+      "id": "quiz_77990776e3",
+      "user_id": "usr_b604c51a37",
+      "title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "difficulty": "medium",
+      "material_id": "mat_08d3a9d920",
+      "created_at": "2026-12-21T10:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which approach avoids recursion call-stack overhead?",
+          "options": [
+            "Top-down memoization",
+            "Bottom-up tabulation",
+            "Naive recursion",
+            "Backtracking"
+          ],
+          "answer_index": 1,
+          "explanation": "Tabulation iteratively fills a table from base cases using loops, avoiding recursion depth limits."
+        },
+        {
+          "id": "q2",
+          "question": "What defines overlapping subproblems?",
+          "options": [
+            "Subproblems are solved in parallel",
+            "The same subproblems are recomputed multiple times",
+            "Subproblems share the same array index",
+            "Solutions only depend on greedy choices"
+          ],
+          "answer_index": 1,
+          "explanation": "DP improves efficiency specifically by caching subproblems that recur repeatedly."
+        },
+        {
+          "id": "q3",
+          "question": "When can a 2D DP table often be compressed into a 1D rolling array?",
+          "options": [
+            "Never",
+            "When transitions only read from the current and previous row",
+            "Only for graph problems",
+            "When memoization is disabled"
+          ],
+          "answer_index": 1,
+          "explanation": "If row i only depends on row i-1, earlier rows can be discarded safely."
+        }
+      ]
+    },
+    {
+      "id": "quiz_4768e79b6e",
+      "user_id": "usr_ca2ea144be",
+      "title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "difficulty": "medium",
+      "material_id": "mat_7f49e3025d",
+      "created_at": "2026-12-19T13:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which complex accepts electrons directly from FADH2?",
+          "options": [
+            "Complex I",
+            "Complex II",
+            "Complex III",
+            "Complex IV"
+          ],
+          "answer_index": 1,
+          "explanation": "FADH2 enters the electron transport chain at Complex II (succinate dehydrogenase), bypassing Complex I."
+        },
+        {
+          "id": "q2",
+          "question": "Where are protons (H+) pumped to establish the proton-motive force?",
+          "options": [
+            "Cytosol",
+            "Mitochondrial matrix",
+            "Intermembrane space",
+            "Endoplasmic reticulum"
+          ],
+          "answer_index": 2,
+          "explanation": "Complexes I, III, and IV pump H+ from the matrix into the intermembrane space."
+        },
+        {
+          "id": "q3",
+          "question": "Cyanide primarily inhibits which component of cellular respiration?",
+          "options": [
+            "ATP synthase",
+            "Complex I",
+            "Complex IV",
+            "Hexokinase"
+          ],
+          "answer_index": 2,
+          "explanation": "Cyanide binds cytochrome c oxidase (Complex IV), preventing electron transfer to oxygen."
+        },
+        {
+          "id": "q4",
+          "question": "What drives ATP synthesis as protons flow through ATP synthase?",
+          "options": [
+            "Direct oxidation of glucose",
+            "Electrochemical proton gradient",
+            "Release of CO2",
+            "Hydrolysis of NADH"
+          ],
+          "answer_index": 1,
+          "explanation": "Chemiosmosis couples the downhill flow of H+ ions down the electrochemical gradient to ADP phosphorylation."
+        }
+      ]
+    },
+    {
+      "id": "quiz_36eb4191ca",
+      "user_id": "usr_ca2ea144be",
+      "title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "difficulty": "medium",
+      "material_id": "mat_05d7827410",
+      "created_at": "2026-12-21T10:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which approach avoids recursion call-stack overhead?",
+          "options": [
+            "Top-down memoization",
+            "Bottom-up tabulation",
+            "Naive recursion",
+            "Backtracking"
+          ],
+          "answer_index": 1,
+          "explanation": "Tabulation iteratively fills a table from base cases using loops, avoiding recursion depth limits."
+        },
+        {
+          "id": "q2",
+          "question": "What defines overlapping subproblems?",
+          "options": [
+            "Subproblems are solved in parallel",
+            "The same subproblems are recomputed multiple times",
+            "Subproblems share the same array index",
+            "Solutions only depend on greedy choices"
+          ],
+          "answer_index": 1,
+          "explanation": "DP improves efficiency specifically by caching subproblems that recur repeatedly."
+        },
+        {
+          "id": "q3",
+          "question": "When can a 2D DP table often be compressed into a 1D rolling array?",
+          "options": [
+            "Never",
+            "When transitions only read from the current and previous row",
+            "Only for graph problems",
+            "When memoization is disabled"
+          ],
+          "answer_index": 1,
+          "explanation": "If row i only depends on row i-1, earlier rows can be discarded safely."
+        }
+      ]
+    },
+    {
+      "id": "quiz_d57e7bbc21",
+      "user_id": "usr_921b29dfe1",
+      "title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "difficulty": "medium",
+      "material_id": "mat_430343800f",
+      "created_at": "2026-12-19T13:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which complex accepts electrons directly from FADH2?",
+          "options": [
+            "Complex I",
+            "Complex II",
+            "Complex III",
+            "Complex IV"
+          ],
+          "answer_index": 1,
+          "explanation": "FADH2 enters the electron transport chain at Complex II (succinate dehydrogenase), bypassing Complex I."
+        },
+        {
+          "id": "q2",
+          "question": "Where are protons (H+) pumped to establish the proton-motive force?",
+          "options": [
+            "Cytosol",
+            "Mitochondrial matrix",
+            "Intermembrane space",
+            "Endoplasmic reticulum"
+          ],
+          "answer_index": 2,
+          "explanation": "Complexes I, III, and IV pump H+ from the matrix into the intermembrane space."
+        },
+        {
+          "id": "q3",
+          "question": "Cyanide primarily inhibits which component of cellular respiration?",
+          "options": [
+            "ATP synthase",
+            "Complex I",
+            "Complex IV",
+            "Hexokinase"
+          ],
+          "answer_index": 2,
+          "explanation": "Cyanide binds cytochrome c oxidase (Complex IV), preventing electron transfer to oxygen."
+        },
+        {
+          "id": "q4",
+          "question": "What drives ATP synthesis as protons flow through ATP synthase?",
+          "options": [
+            "Direct oxidation of glucose",
+            "Electrochemical proton gradient",
+            "Release of CO2",
+            "Hydrolysis of NADH"
+          ],
+          "answer_index": 1,
+          "explanation": "Chemiosmosis couples the downhill flow of H+ ions down the electrochemical gradient to ADP phosphorylation."
+        }
+      ]
+    },
+    {
+      "id": "quiz_587f089dd4",
+      "user_id": "usr_921b29dfe1",
+      "title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "difficulty": "medium",
+      "material_id": "mat_6455bb892f",
+      "created_at": "2026-12-21T10:00:00+00:00",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Which approach avoids recursion call-stack overhead?",
+          "options": [
+            "Top-down memoization",
+            "Bottom-up tabulation",
+            "Naive recursion",
+            "Backtracking"
+          ],
+          "answer_index": 1,
+          "explanation": "Tabulation iteratively fills a table from base cases using loops, avoiding recursion depth limits."
+        },
+        {
+          "id": "q2",
+          "question": "What defines overlapping subproblems?",
+          "options": [
+            "Subproblems are solved in parallel",
+            "The same subproblems are recomputed multiple times",
+            "Subproblems share the same array index",
+            "Solutions only depend on greedy choices"
+          ],
+          "answer_index": 1,
+          "explanation": "DP improves efficiency specifically by caching subproblems that recur repeatedly."
+        },
+        {
+          "id": "q3",
+          "question": "When can a 2D DP table often be compressed into a 1D rolling array?",
+          "options": [
+            "Never",
+            "When transitions only read from the current and previous row",
+            "Only for graph problems",
+            "When memoization is disabled"
+          ],
+          "answer_index": 1,
+          "explanation": "If row i only depends on row i-1, earlier rows can be discarded safely."
+        }
+      ]
+    }
+  ],
+  "quiz_attempts": [
+    {
+      "id": "att_2bf305d90d",
+      "user_id": "usr_a8fd8edc5e",
+      "quiz_id": "quiz_66d03585e4",
+      "quiz_title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "completed_at": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "att_887ed99ce0",
+      "user_id": "usr_a8fd8edc5e",
+      "quiz_id": "quiz_0a3ba809cb",
+      "quiz_title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "score": 3,
+      "total": 3,
+      "accuracy": 100.0,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "completed_at": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "id": "att_969494517b",
+      "user_id": "usr_a8fd8edc5e",
+      "quiz_id": "quiz_6743a5badb",
+      "quiz_title": "Elasticity Quick Check",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "score": 3,
+      "total": 4,
+      "accuracy": 75.0,
+      "answers": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "completed_at": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "id": "att_057975e03d",
+      "user_id": "usr_a8fd8edc5e",
+      "quiz_id": "quiz_c0509bade2",
+      "quiz_title": "Graph Traversal Warmup",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "completed_at": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "id": "att_042e339fac",
+      "user_id": "usr_b604c51a37",
+      "quiz_id": "quiz_7ece029dc7",
+      "quiz_title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "completed_at": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "att_78b8c646b3",
+      "user_id": "usr_b604c51a37",
+      "quiz_id": "quiz_77990776e3",
+      "quiz_title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "score": 3,
+      "total": 3,
+      "accuracy": 100.0,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "completed_at": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "id": "att_356e122693",
+      "user_id": "usr_b604c51a37",
+      "quiz_id": "quiz_7d1b8028a3",
+      "quiz_title": "Elasticity Quick Check",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "score": 3,
+      "total": 4,
+      "accuracy": 75.0,
+      "answers": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "completed_at": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "id": "att_f79edf2cd0",
+      "user_id": "usr_b604c51a37",
+      "quiz_id": "quiz_56bcf29a96",
+      "quiz_title": "Graph Traversal Warmup",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "completed_at": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "id": "att_79a9428301",
+      "user_id": "usr_ca2ea144be",
+      "quiz_id": "quiz_4768e79b6e",
+      "quiz_title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "completed_at": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "att_b497a6bf6b",
+      "user_id": "usr_ca2ea144be",
+      "quiz_id": "quiz_36eb4191ca",
+      "quiz_title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "score": 3,
+      "total": 3,
+      "accuracy": 100.0,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "completed_at": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "id": "att_8508cd13a0",
+      "user_id": "usr_ca2ea144be",
+      "quiz_id": "quiz_fd3cafcd8e",
+      "quiz_title": "Elasticity Quick Check",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "score": 3,
+      "total": 4,
+      "accuracy": 75.0,
+      "answers": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "completed_at": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "id": "att_ec52357c03",
+      "user_id": "usr_ca2ea144be",
+      "quiz_id": "quiz_0268ef488b",
+      "quiz_title": "Graph Traversal Warmup",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "completed_at": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "id": "att_98bde13381",
+      "user_id": "usr_921b29dfe1",
+      "quiz_id": "quiz_d57e7bbc21",
+      "quiz_title": "Oxidative Phosphorylation Checkpoint",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "completed_at": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "id": "att_c96ad46da5",
+      "user_id": "usr_921b29dfe1",
+      "quiz_id": "quiz_587f089dd4",
+      "quiz_title": "Dynamic Programming Practice",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "score": 3,
+      "total": 3,
+      "accuracy": 100.0,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "completed_at": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "id": "att_6a01225b33",
+      "user_id": "usr_921b29dfe1",
+      "quiz_id": "quiz_1f8a747d3c",
+      "quiz_title": "Elasticity Quick Check",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "score": 3,
+      "total": 4,
+      "accuracy": 75.0,
+      "answers": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "completed_at": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "id": "att_73822b2ee1",
+      "user_id": "usr_921b29dfe1",
+      "quiz_id": "quiz_c65aacaeef",
+      "quiz_title": "Graph Traversal Warmup",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "score": 2,
+      "total": 4,
+      "accuracy": 50.0,
+      "answers": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "completed_at": "2026-12-23T08:00:00+00:00"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses_c66f1d6df9",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Review Oxidative Phosphorylation Deck",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "duration_min": 35,
+      "session_type": "Flashcards",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_d4400c0eae",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Graph Algorithms BFS/DFS Practice",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "duration_min": 45,
+      "session_type": "Quiz Drill",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_9539a896cd",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Dynamic Programming Timed Set",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "duration_min": 50,
+      "session_type": "Deep Work",
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "id": "ses_a8caa7b422",
+      "user_id": "usr_a8fd8edc5e",
+      "title": "Elasticity & Tax Incidence Notes",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "date": "2026-12-25",
+      "time": "15:30",
+      "duration_min": 30,
+      "session_type": "Summary Review",
+      "priority": "low",
+      "completed": true
+    },
+    {
+      "id": "ses_0a9b5eb653",
+      "user_id": "usr_b604c51a37",
+      "title": "Review Oxidative Phosphorylation Deck",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "duration_min": 35,
+      "session_type": "Flashcards",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_55740a764f",
+      "user_id": "usr_b604c51a37",
+      "title": "Graph Algorithms BFS/DFS Practice",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "duration_min": 45,
+      "session_type": "Quiz Drill",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_f9a4889ff4",
+      "user_id": "usr_b604c51a37",
+      "title": "Dynamic Programming Timed Set",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "duration_min": 50,
+      "session_type": "Deep Work",
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "id": "ses_b536ea2acc",
+      "user_id": "usr_b604c51a37",
+      "title": "Elasticity & Tax Incidence Notes",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "date": "2026-12-25",
+      "time": "15:30",
+      "duration_min": 30,
+      "session_type": "Summary Review",
+      "priority": "low",
+      "completed": true
+    },
+    {
+      "id": "ses_24d14aedd4",
+      "user_id": "usr_ca2ea144be",
+      "title": "Review Oxidative Phosphorylation Deck",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "duration_min": 35,
+      "session_type": "Flashcards",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_9c60f7f9e5",
+      "user_id": "usr_ca2ea144be",
+      "title": "Graph Algorithms BFS/DFS Practice",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "duration_min": 45,
+      "session_type": "Quiz Drill",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_cec290d740",
+      "user_id": "usr_ca2ea144be",
+      "title": "Dynamic Programming Timed Set",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "duration_min": 50,
+      "session_type": "Deep Work",
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "id": "ses_d78966b8b8",
+      "user_id": "usr_ca2ea144be",
+      "title": "Elasticity & Tax Incidence Notes",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "date": "2026-12-25",
+      "time": "15:30",
+      "duration_min": 30,
+      "session_type": "Summary Review",
+      "priority": "low",
+      "completed": true
+    },
+    {
+      "id": "ses_72200ccc1f",
+      "user_id": "usr_921b29dfe1",
+      "title": "Review Oxidative Phosphorylation Deck",
+      "subject": "Biology",
+      "topic": "Oxidative Phosphorylation",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "duration_min": 35,
+      "session_type": "Flashcards",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_8fa9845e24",
+      "user_id": "usr_921b29dfe1",
+      "title": "Graph Algorithms BFS/DFS Practice",
+      "subject": "Computer Science",
+      "topic": "Graph Algorithms",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "duration_min": 45,
+      "session_type": "Quiz Drill",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "ses_6ed5931b95",
+      "user_id": "usr_921b29dfe1",
+      "title": "Dynamic Programming Timed Set",
+      "subject": "Computer Science",
+      "topic": "Dynamic Programming",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "duration_min": 50,
+      "session_type": "Deep Work",
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "id": "ses_fbf6e68dc2",
+      "user_id": "usr_921b29dfe1",
+      "title": "Elasticity & Tax Incidence Notes",
+      "subject": "Microeconomics",
+      "topic": "Price Elasticity",
+      "date": "2026-12-25",
+      "time": "15:30",
+      "duration_min": 30,
+      "session_type": "Summary Review",
+      "priority": "low",
+      "completed": true
+    }
+  ],
+  "study_logs": [
+    {
+      "user_id": "usr_a8fd8edc5e",
+      "date": "2026-12-17",
+      "minutes": 35
+    },
+    {
+      "user_id": "usr_a8fd8edc5e",
+      "date": "2026-12-18",
+      "minutes": 50
+    },
+    {
+      "user_id": "usr_a8fd8edc5e",
+      "date": "2026-12-19",
+      "minutes": 40
+    },
+    {
+      "user_id": "usr_a8fd8edc5e",
+      "date": "2026-12-20",
+      "minutes": 25
+    },
+    {
+      "user_id": "usr_a8fd8edc5e",
+      "date": "2026-12-21",
+      "minutes": 65
+    },
+    {
+      "user_id": "usr_a8fd8edc5e",
+      "date": "2026-12-22",
+      "minutes": 45
+    },
+    {
+      "user_id": "usr_a8fd8edc5e",
+      "date": "2026-12-23",
+      "minutes": 30
+    },
+    {
+      "user_id": "usr_b604c51a37",
+      "date": "2026-12-17",
+      "minutes": 35
+    },
+    {
+      "user_id": "usr_b604c51a37",
+      "date": "2026-12-18",
+      "minutes": 50
+    },
+    {
+      "user_id": "usr_b604c51a37",
+      "date": "2026-12-19",
+      "minutes": 40
+    },
+    {
+      "user_id": "usr_b604c51a37",
+      "date": "2026-12-20",
+      "minutes": 25
+    },
+    {
+      "user_id": "usr_b604c51a37",
+      "date": "2026-12-21",
+      "minutes": 65
+    },
+    {
+      "user_id": "usr_b604c51a37",
+      "date": "2026-12-22",
+      "minutes": 45
+    },
+    {
+      "user_id": "usr_b604c51a37",
+      "date": "2026-12-23",
+      "minutes": 30
+    },
+    {
+      "user_id": "usr_ca2ea144be",
+      "date": "2026-12-17",
+      "minutes": 35
+    },
+    {
+      "user_id": "usr_ca2ea144be",
+      "date": "2026-12-18",
+      "minutes": 50
+    },
+    {
+      "user_id": "usr_ca2ea144be",
+      "date": "2026-12-19",
+      "minutes": 40
+    },
+    {
+      "user_id": "usr_ca2ea144be",
+      "date": "2026-12-20",
+      "minutes": 25
+    },
+    {
+      "user_id": "usr_ca2ea144be",
+      "date": "2026-12-21",
+      "minutes": 65
+    },
+    {
+      "user_id": "usr_ca2ea144be",
+      "date": "2026-12-22",
+      "minutes": 45
+    },
+    {
+      "user_id": "usr_ca2ea144be",
+      "date": "2026-12-23",
+      "minutes": 30
+    },
+    {
+      "user_id": "usr_921b29dfe1",
+      "date": "2026-12-17",
+      "minutes": 35
+    },
+    {
+      "user_id": "usr_921b29dfe1",
+      "date": "2026-12-18",
+      "minutes": 50
+    },
+    {
+      "user_id": "usr_921b29dfe1",
+      "date": "2026-12-19",
+      "minutes": 40
+    },
+    {
+      "user_id": "usr_921b29dfe1",
+      "date": "2026-12-20",
+      "minutes": 25
+    },
+    {
+      "user_id": "usr_921b29dfe1",
+      "date": "2026-12-21",
+      "minutes": 65
+    },
+    {
+      "user_id": "usr_921b29dfe1",
+      "date": "2026-12-22",
+      "minutes": 45
+    },
+    {
+      "user_id": "usr_921b29dfe1",
+      "date": "2026-12-23",
+      "minutes": 40
+    }
+  ],
+  "settings": {
+    "groq_model": "openai/gpt-oss-120b"
+  }
+}
