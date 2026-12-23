@@ -1,4 +1,5 @@
 const TOKEN_KEY = 'studyai_auth_token';
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '');
 
 export function getStoredToken() {
   try {
@@ -29,7 +30,8 @@ async function request(path, options = {}) {
     headers.Authorization = `Bearer ${token}`;
   }
 
-  const res = await fetch(path, {
+  const url = API_BASE_URL && path.startsWith('/') ? `${API_BASE_URL}${path}` : path;
+  const res = await fetch(url, {
     ...options,
     headers,
     credentials: 'include',

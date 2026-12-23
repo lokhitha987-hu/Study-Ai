@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from flask import Flask, jsonify, send_from_directory
 from flask_cors import CORS
@@ -19,8 +20,20 @@ def create_app() -> Flask:
     app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
     app.config["SESSION_COOKIE_HTTPONLY"] = True
 
+    configured_origins = [
+        origin.strip()
+        for origin in os.environ.get("CORS_ORIGINS", "").split(",")
+        if origin.strip()
+    ]
+    allowed_origins = list(dict.fromkeys([
+        "https://study-ai-987.web.app",
+        "https://study-ai-987.firebaseapp.com",
+        "https://study-ai-x2wk.onrender.com",
+        *configured_origins,
+    ]))
     CORS(
         app,
+        origins=allowed_origins,
         supports_credentials=True,
         allow_headers=["Content-Type", "Authorization", "ngrok-skip-browser-warning"],
         methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
