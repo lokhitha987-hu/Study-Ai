@@ -152,7 +152,11 @@ def _verify_firebase_id_token(id_token: str):
         claims = verified.json()
         if (
             claims.get("aud") == project_id
-            and claims.get("iss") in ("accounts.google.com", "https://accounts.google.com")
+            and claims.get("iss") in (
+                "accounts.google.com",
+                "https://accounts.google.com",
+                f"https://securetoken.google.com/{project_id}",
+            )
             and claims.get("email")
         ):
             return claims
